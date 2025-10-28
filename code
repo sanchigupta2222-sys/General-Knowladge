@@ -1,0 +1,8 @@
+# General-Knowladge# Example: gk_questions.py
+gk_questions = [
+    ("What is the capital of India?", "New Delhi"),
+    ("Who wrote the National Anthem?", "Rabindranath Tagore"),
+    ("Which planet is known as the Red Planet?", "Mars"),
+    ("In which year did India get independence?", "1947"),
+    ("What is the largest ocean in the world?", "Pacific Ocean")
+]
