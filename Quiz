@@ -1,0 +1,25 @@
+# quiz_engine.py
+from math_questions import math_questions
+from gk_questions import gk_questions
+
+# Combine all questions
+all_questions = math_questions + gk_questions
+
+# Initialize score
+score = 0
+
+print("🎮 Welcome to the Simple Quiz Game! 🎯")
+print("Let's begin!\n")
+
+# Ask each question
+for question, correct_answer in all_questions:
+    user_answer = input(f"{question} ").strip()
+    if user_answer.lower() == correct_answer.lower():
+        print("✅ Correct!\n")
+        score += 1
+    else:
+        print(f"❌ Wrong! The correct answer is: {correct_answer}\n")
+
+# Show final result
+print("🏁 Quiz Completed!")
+print(f"Your final score is {score} out of {len(all_questions)}.")
